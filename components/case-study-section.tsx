@@ -1,46 +1,53 @@
-import { ArrowRight } from 'lucide-react'
+import { ArrowUp } from 'lucide-react'
 
-const steps = [
+const highlights = [
   {
     number: '01',
-    title: 'Find the opportunity',
-    description: 'Explore how professional accounting experience could become a training business alongside existing employment.',
+    title: 'Proof she already had',
+    description: 'Years on payroll and paying side clients who already trusted her work.',
   },
   {
     number: '02',
-    title: 'Shape the offer',
-    description: 'Organize beginner, intermediate, and advanced learning into clear training packages and pricing.',
+    title: 'What was missing',
+    description: 'Her skill was never the problem. Her offer was missing.',
   },
   {
     number: '03',
-    title: 'Prepare to launch',
-    description: 'Build a dedicated website with training choices, enquiry and booking paths, plus an initial marketing plan.',
+    title: 'What we are building',
+    description: 'A full system: a page, videos and ads, so new students can find her.',
   },
 ]
 
 export default function CaseStudySection() {
   return (
-    <section className="case-study section-pad" id="case-study" aria-labelledby="case-study-title">
-      <div className="section-kicker">A REAL CLIENT ENGAGEMENT <span>03 / 05</span></div>
+    <section className="case-study section-pad" id="example" aria-labelledby="case-study-title">
+      <div className="section-kicker">
+        A REAL EXAMPLE <span>04 / 06</span>
+      </div>
       <div className="case-study-intro">
         <div>
           <p className="case-study-label">ANONYMIZED CLIENT STORY</p>
-          <h2 id="case-study-title">From accounting experience to a training offer.</h2>
+          <h2 id="case-study-title">Her skill was never the problem. Her offer was missing.</h2>
         </div>
-        <p className="case-study-summary">An accounting professional wanted to explore a business of her own without immediately leaving her job. The work focused on turning her expertise into a clear offer and a practical foundation for taking it to market.</p>
+        <p className="case-study-summary">
+          An accountant has been on payroll for years. She is good, she is tired of her job, and she already has paying
+          side clients. We are building her a full system: a page, videos and ads, so new students can find her.
+        </p>
       </div>
       <div className="case-study-steps">
-        {steps.map((step) => (
-          <article className="case-study-step" key={step.number}>
-            <span>{step.number}</span>
-            <h3>{step.title}</h3>
-            <p>{step.description}</p>
+        {highlights.map((item) => (
+          <article className="case-study-step" key={item.number}>
+            <span>{item.number}</span>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
           </article>
         ))}
       </div>
       <div className="case-study-footer">
-        <p>Business direction, offer packaging, pricing, website development, and initial marketing planning.</p>
-        <a href="#conversation">Explore your next step <ArrowRight size={15} aria-hidden="true" /></a>
+        <p>Start with the same first step: turn your proof into a one-page offer.</p>
+        <a href="#workbook-form">
+          Get the free workbook <ArrowUp size={15} aria-hidden="true" />
+        </a>
       </div>
     </section>
   )

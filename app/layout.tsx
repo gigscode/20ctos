@@ -10,14 +10,16 @@ const nunito = Nunito({
 })
 
 export const metadata: Metadata = {
-  title: "20 Conversations with Olajide Igbalaye | Let's Make Progress",
-  description: 'Explore how business thinking, digital products, AI, marketing, teaching, and mentorship can turn your skills and ideas into practical next steps. Join Olajide Igbalaye for a free initial conversation.',
+  title: 'Free Workbook: Turn What You Know Into a Paid Program | Olajide Igbalaye',
+  description:
+    'People already pay for your skill. Now build the offer. Download a free 27-page fillable workbook with an example under every exercise.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: "20 Conversations with Olajide Igbalaye | Let's Make Progress",
-    description: 'Turn an idea, skill, or challenge into a practical next step through business strategy, digital products, AI, and mentorship.',
+    title: 'People already pay for your skill. Now build the offer.',
+    description:
+      'A free 27-page fillable workbook for skilled people who want to turn what they know into a paid program.',
     type: 'website',
-    images: [{ url: '/og-campaign.png', width: 1200, height: 630, alt: '20 Conversations with Olajide Igbalaye' }],
+    images: [{ url: '/og-campaign.png', width: 1200, height: 630, alt: 'Free workbook by Olajide Igbalaye' }],
   },
   robots: { index: true, follow: true },
   icons: {
